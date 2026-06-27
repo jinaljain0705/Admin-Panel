@@ -65,6 +65,3 @@ jwt
 - Review Management: 📜 Admins can view and delete product reviews.
 - Stock Management: 📉 Product stock is automatically decreased upon shipment.
 
-
-
-<h2>📬 Contact</h2>
